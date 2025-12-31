@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Ali! ❤️</title>
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="animations.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Dancing+Script:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Initial Interaction Screen (Required for audio) -->
+    <div id="start-screen" class="screen active">
+        <div class="start-container">
+            <div class="start-box">
+                <h1><i class="fas fa-heart"></i> A Special Surprise for You!</h1>
+                <p class="start-subtitle">I LOVE YOU SO MUCH!</p>
+                
+                <button id="start-btn" class="start-button">
+                    <i class="fas fa-play-circle"></i> Start the Birthday Surprise
+                </button>
+                
+                <div class="audio-note">
+                    <i class="fas fa-volume-up"></i> Make sure your sound is turned on
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Login Screen -->
+    <div id="login-screen" class="screen">
+        <div class="video-background">
+            <!-- Your video with audio -->
+            <video id="bg-video" playsinline webkit-playsinline>
+                <source src="B819345E-9AC3-482E-BBB9-21B365F90BB7.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+            </video>
+            <div class="video-overlay"></div>
+            
+            <!-- Audio Controls -->
+            <div class="audio-controls">
+                <button id="play-btn" class="audio-btn">
+                    <i class="fas fa-play"></i> Play Video
+                </button>
+                <button id="mute-btn" class="audio-btn">
+                    <i class="fas fa-volume-up"></i> Sound On
+                </button>
+            </div>
+        </div>
+        
+        <div class="login-container">
+            <div class="login-box">
+                <h1><i class="fas fa-heart"></i> Enter Our Special Date</h1>
+                <p class="subtitle">The day our story began</p>
+                
+                <div class="input-group">
+                    <input type="text" id="anniversary-input" placeholder="Enter our anniversary (MMDDYY)">
+                    <button id="submit-date">
+                        <i class="fas fa-unlock"></i> Enter
+                    </button>
+                </div>
+                
+                <div class="hint">
+                    <i class="fas fa-lightbulb"></i> Hint: It's 6 digits, starting with 01...
+                </div>
+                
+                <div id="error-message" class="hidden">
+                    <i class="fas fa-times-circle"></i> <span id="error-text"></span>
+                </div>
+                
+                <!-- Video Status -->
+                <div class="video-status">
+                    <i class="fas fa-video"></i> 
+                    <span id="video-status-text">Video ready to play</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Rest of your HTML remains the same -->
+    <!-- Love Question Screen -->
+    <div id="question-screen" class="screen">
+        <div class="question-container">
+            <div class="question-box">
+                <h2><i class="fas fa-question-circle"></i> Important Question</h2>
+                <p class="question">Do you really love me?</p>
+                
+                <div class="button-group">
+                    <button id="yes-btn" class="btn-yes">
+                        <i class="fas fa-heart"></i> YES! Absolutely
+                    </button>
+                    <button id="no-btn" class="btn-no">
+                        <i class="fas fa-times"></i> Umm... NO
+                    </button>
+                </div>
+                
+                <div class="floating-hearts">
+                    <i class="fas fa-heart"></i>
+                    <i class="fas fa-heart"></i>
+                    <i class="fas fa-heart"></i>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Birthday Celebration Screen -->
+    <div id="birthday-screen" class="screen">
+        <div class="celebration-container">
+            <!-- Animated Cake -->
+            <div class="cake-container">
+                <div class="cake">
+                    <div class="layer layer-top"></div>
+                    <div class="layer layer-middle"></div>
+                    <div class="layer layer-bottom"></div>
+                    <div class="cake-top">
+                        <div class="candle"></div>
+                        <div class="flame"></div>
+                    </div>
+                </div>
+                
+                <div class="cake-shadow"></div>
+                <div class="birthday-text">Happy Birthday Ali!</div>
+            </div>
+            
+            <!-- Message Button -->
+            <div id="message-btn-container" class="hidden">
+                <button id="open-card-btn" class="btn-card">
+                    <i class="fas fa-envelope"></i> Press this
+                </button>
+            </div>
+            
+            <!-- Birthday Card -->
+            <div id="birthday-card" class="hidden">
+                <div class="card-front">
+                    <div class="card-content">
+                        <h3>To My Dearest Ali,</h3>
+                        <div class="message" id="personal-message">
+                            <!-- Your message will appear here -->
+                        </div>
+                        <div class="signature">
+                            With all my love,<br>
+                            Your Partner ❤️
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <audio id="birthday-audio" loop>
+            <source src="Message_birthday.m4a" type="audio/mpeg">
+        </audio>
+        
+        <div class="floating-elements">
+            <div class="floating-balloon balloon1">🎈</div>
+            <div class="floating-balloon balloon2">🎉</div>
+            <div class="floating-balloon balloon3">✨</div>
+        </div>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
